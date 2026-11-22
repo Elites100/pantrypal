@@ -20,12 +20,14 @@ Track what's in your kitchen, see what's about to expire, build a shopping list,
 
 ## Quick start (no database install needed)
 
-You need Python 3.11+ and Node 20+.
+You need Python 3.11+ and Node 20+. 
+Instructions for power shell
 
 ### 1. Backend
 ```bash
 cd backend
-python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
+python -m venv .venv                # Windows: .venv\Scripts\activate for linux (python -m venv .venv && source .venv/bin/activate)
+.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 python manage.py migrate
 python manage.py seed_demo          # optional: demo user + sample data (demo / demopass123)
