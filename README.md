@@ -65,7 +65,7 @@ python manage.py migrate
 | `DJANGO_SECRET_KEY` | **Set this in production.** |
 | `DJANGO_DEBUG` | `0` in production. |
 | `CORS_ALLOWED_ORIGINS` | Comma-separated frontend origins. |
-| `VITE_API_URL` (frontend) | API base URL if not `http://localhost:8000/api`. |
+| `VITE_API_URL` (frontend) | API base URL. Defaults to `/api` for same-origin deployment; set `http://localhost:8000/api` for the separate local backend. |
 
 ### Expiry email alerts
 ```bash

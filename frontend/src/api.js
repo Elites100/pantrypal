@@ -1,5 +1,5 @@
 // Small fetch wrapper: attaches the JWT, and transparently refreshes it once on a 401.
-const BASE = import.meta.env.VITE_API_URL || 'http://localhost:8000/api'
+const BASE = (import.meta.env.VITE_API_URL || '/api').replace(/\/$/, '')
 
 const tokens = {
   get access() { return localStorage.getItem('pp_access') },
